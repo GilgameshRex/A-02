@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Coop — 3D 畜牧原型",
+  "description": "使用 Vite + TypeScript + Three.js 打造的純前端 3D 第一人稱畜牧遊戲 Step 1 最小可玩原型，支援第一人稱移動碰撞、養雞撿蛋、買賣商店與 localStorage 存檔。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

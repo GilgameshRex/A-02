@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Woolly Meadow — 3D 牧羊與建屋</title>
+    <meta
+      name="description"
+      content="使用 Vite + TypeScript + Three.js 打造的純前端 3D 第一人稱養羊與建屋遊戲，支援羊群餵食剪毛、晝夜循環與睡覺跳過隔天、屋內格線家具擺放旋轉與坪數擴建。"
+    />
+    <meta property="og:title" content="Woolly Meadow — 3D 牧羊與建屋" />
+    <meta
+      property="og:description"
+      content="使用 Vite + TypeScript + Three.js 打造的純前端 3D 第一人稱養羊與建屋遊戲，支援晝夜循環、家具擺放旋轉與小屋擴建。"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="overflow-hidden bg-[#1e2718] text-[#f7f2e7] select-none">
+    <div id="game-root" class="relative h-screen w-screen overflow-hidden">
+      <div id="canvas-container" class="absolute inset-0"></div>
+      <div id="hud-layer" class="pointer-events-none fixed inset-0 z-10"></div>
+      <div id="modal-layer" class="pointer-events-none fixed inset-0 z-20"></div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
